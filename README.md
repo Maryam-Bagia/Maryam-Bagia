@@ -18,7 +18,7 @@
 
 I'm a Computer Engineering diploma student at **Government Polytechnic for Girls, Surat**, with a growing passion for Android development. My journey started with curiosity about Kotlin and Jetpack Compose and has grown into a genuine love for building clean, user-friendly, reactive mobile apps.
 
-- 🎓 Diploma in Computer Engineering (GTU) — **CGPA: 9.68/10**
+- 🎓 Diploma in Computer Engineering (GTU) — **CGPA: 9.94/10**
 - 📱 Focused on **Android development** with Kotlin & Jetpack Compose
 - 🏅 Earned **20+ Google Android developer badges**
 - 🌍 Active member of **GDG Surat** and **Women Techmakers**
