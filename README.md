@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Maryam Bagia 👋</h1>
-<h3 align="center">Aspiring AI Engineer | Learning in Public | Open to AI Engineer Internships</h3>
+<h3 align="center">AI Engineer | Learning in Public | Open to AI Engineer Internships</h3>
 
 <p align="center">
   <a href="https://linkedin.com/in/maryam-bagia-587570375"><img src="https://img.shields.io/badge/Open%20to%20Work-AI%20Engineer%20Intern-10B981?style=for-the-badge&logo=target&logoColor=white" /></a>
