@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=6F42C1&center=true&vCenter=true&width=580&lines=Aspiring+AI+Engineer+%7C+Learning+in+Public;Posting+Daily+AI+Progress+on+LinkedIn;Sem+6+Computer+Engg.+%7C+9.94+CGPA+(till+Sem+4);Actively+Seeking+AI+Engineer+Internships" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=6F42C1&center=true&vCenter=true&width=580&lines=AI+Engineer+%7C+Learning+in+Public;Posting+Daily+AI+Progress+on+LinkedIn;Sem+6+Computer+Engg.+%7C+9.94+CGPA+(till+Sem+4);Actively+Seeking+AI+Engineer+Internships" alt="Typing SVG" />
 </p>
 
 ---
